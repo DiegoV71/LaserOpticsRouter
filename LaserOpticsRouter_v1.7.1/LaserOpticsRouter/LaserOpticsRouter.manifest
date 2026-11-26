@@ -1,6 +1,7 @@
 {
   "autodeskProduct": "Fusion360",
   "type": "addin",
+  "id": "3b95287f-5231-4405-9be1-1840d7105a31",
   "author": "Amon P. Lanz",
   "description": {
     "": "LaserOpticsRouter \u2014 visual optical layout, configurable CAD optics, fast preview and saved beam endpoints."
